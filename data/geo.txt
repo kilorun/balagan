@@ -1,8 +1,18 @@
-{
-    "what": "Hotels"
-    ,"where": "Asia|Israel|Jerusalem_District|Jerusalem"
-    ,"url": "https://raw.githubusercontent.com/kilorun/balagan/refs/heads/main/data/Hotels/Asia/Israel/Jerusalem_District/Jerusalem/data.txt"
-    ,"data":[]
-    , "icon":"🏠"
-    , "title": [{"k": "en", "v": "Hotels"},{"k": "he", "v": "מלונות"}]
-},
+{region:"Middle East",country:"Israel",state:"Jerusalem District",city:"Jerusalem",borough:"Beit HaKerem",neighborhood:""},
+{region:"Middle East",country:"Israel",state:"Jerusalem District",city:"Jerusalem",borough:"Nahalat Shiv`a",neighborhood:""},
+{region:"Middle East",country:"Israel",state:"Jerusalem District",city:"Jerusalem",borough:"Pisgat Zeev",neighborhood:"Pisgat Zeev Tzafon"},
+{region:"Middle East",country:"Israel",state:"Jerusalem District",city:"Jerusalem",borough:"Ramot",neighborhood:"Ramot Alef"},
+{region:"Middle East",country:"Israel",state:"Jerusalem District",city:"Jerusalem",borough:"Downtown Triangle",neighborhood:""},
+{region:"Middle East",country:"Israel",state:"Jerusalem District",city:"Mevaseret Zion",borough:"",neighborhood:""},
+{region:"Middle East",country:"Israel",state:"Tel Aviv District",city:"Tel Aviv",borough:"NorthWest",neighborhood:"Ramat Aviv Alef"},
+{region:"Middle East",country:"Israel",state:"Tel Aviv District",city:"Ramat Gan",borough:"Tel Ganim",neighborhood:""},
+{region:"Middle East",country:"Israel",state:"Tel Aviv District",city:"Givatayim",borough:"Arlozorov",neighborhood:""},
+{region:"Middle East",country:"Israel",state:"Tel Aviv District",city:"Givatayim",borough:"Giv`at Rambam",neighborhood:""},
+{region:"Middle East",country:"Israel",state:"Tel Aviv District",city:"Givatayim",borough:"Sheinkin",neighborhood:""},
+{region:"Middle East",country:"Israel",state:"Central District",city:"Netanya",borough:"",neighborhood:""},
+{region:"Middle East",country:"Israel",state:"Southern District",city:"Ashkelon",borough:"",neighborhood:""},
+{region:"Middle East",country:"Israel",state:"Southern District",city:"Beersheba",borough:"",neighborhood:""},
+{region:"Middle East",country:"Israel",state:"Southern District",city:"Dead Sea",borough:"",neighborhood:""},
+{region:"Middle East",country:"Israel",state:"Northern District",city:"Tiberias",borough:"Shikun ha-Dayagim",neighborhood:""},
+{region:"North America",country:"United States",state:"New York",city:"New York",borough:"Brooklyn",neighborhood:"Kensington"},
+{region:"North America",country:"United States",state:"Nevada",city:"Las Vegas",borough:"Summerlin",neighborhood:""},
