@@ -1,1 +1,8 @@
-aaa
+{
+    "what": "Hotels"
+    ,"where": "Asia|Israel|Jerusalem_District|Jerusalem"
+    ,"url": "https://raw.githubusercontent.com/kilorun/balagan/refs/heads/main/data/Hotels/Asia/Israel/Jerusalem_District/Jerusalem/data.txt"
+    ,"data":[]
+    , "icon":"🏠"
+    , "title": [{"k": "en", "v": "Hotels"},{"k": "he", "v": "מלונות"}]
+},
