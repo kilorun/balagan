@@ -1,1 +1,7 @@
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Jerusalem","borough":"Beit HaKerem","neighborhood":""},
+{"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Jerusalem","borough":"Nahalat Shiv`a","neighborhood":""},
+{"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Jerusalem","borough":"Pisgat Zeev","neighborhood":"Pisgat Zeev Tzafon"},
+{"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Jerusalem","borough":"Ramot","neighborhood":"Ramot Alef"},
+{"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Jerusalem","borough":"Downtown Triangle","neighborhood":""},
+{"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Mevaseret Zion","borough":"","neighborhood":""},
+
