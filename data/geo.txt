@@ -4,6 +4,7 @@
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Jerusalem","borough":"Ramot","neighborhood":"Ramot Alef"},
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Jerusalem","borough":"Downtown Triangle","neighborhood":""},
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Mevaseret Zion","borough":"","neighborhood":""},
+{"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Beit Shemesh","borough":"","neighborhood":""},
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Tel Aviv District","city":"Tel Aviv","borough":"NorthWest","neighborhood":"Ramat Aviv Alef"},
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Tel Aviv District","city":"Ramat Gan","borough":"Tel Ganim","neighborhood":""},
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Tel Aviv District","city":"Givatayim","borough":"Arlozorov","neighborhood":""},
