@@ -14,6 +14,13 @@
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Southern District","city":"Beersheba","borough":"","neighborhood":""},
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Southern District","city":"Dead Sea","borough":"","neighborhood":""},
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Northern District","city":"Tiberias","borough":"Shikun ha-Dayagim","neighborhood":""},
+{"continent":"Asia","region":"Middle East","country":"United Arab Emirates","state":"","city":"Dubai","borough":"","neighborhood":""},
+{"continent":"Asia","region":"Middle East","country":"United Arab Emirates","state":"","city":"Abu Dhabi","borough":"","neighborhood":""},
+{"continent":"Asia","region":"Middle East","country":"Turkey","state":"","city":"Istanbul","borough":"","neighborhood":""},
+{"continent":"Asia","region":"Middle East","country":"Turkey","state":"","city":"Antalya","borough":"","neighborhood":""},
+{"continent":"Asia","region":"Middle East","country":"Turkey","state":"","city":"Ankara","borough":"","neighborhood":""},
+{"continent":"Asia","region":"Middle East","country":"Jordan","state":"","city":"Petra","borough":"","neighborhood":""},
+{"continent":"Asia","region":"Middle East","country":"Egypt","state":"","city":"Sharm El Sheikh","borough":"","neighborhood":""},
 {"continent":"North America","region":"North America","country":"United States","state":"New York","city":"New York","borough":"Brooklyn","neighborhood":"Kensington"},
 {"continent":"North America","region":"North America","country":"United States","state":"Nevada","city":"Las Vegas","borough":"Summerlin","neighborhood":""},
 
