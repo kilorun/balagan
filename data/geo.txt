@@ -24,4 +24,11 @@
 {"continent":"Asia","region":"Middle East","country":"Egypt","state":"","city":"Sharm El Sheikh","borough":"","neighborhood":""},
 {"continent":"North America","region":"North America","country":"United States","state":"New York","city":"New York","borough":"Brooklyn","neighborhood":"Kensington"},
 {"continent":"North America","region":"North America","country":"United States","state":"Nevada","city":"Las Vegas","borough":"Summerlin","neighborhood":""},
-
+{"continent":"Europe","region":"Northern Europe","country":"United Kingdom","state":"","city":"770","borough":"","neighborhood":""},
+{"continent":"Europe","region":"Western Europe","country":"France","state":"","city":"770","borough":"","neighborhood":""},
+{"continent":"Europe","region":"Western Europe","country":"Germany","state":"","city":"770","borough":"","neighborhood":""},
+{"continent":"Europe","region":"Southern Europe","country":"Greece","state":"","city":"770","borough":"","neighborhood":""},
+{"continent":"Europe","region":"Southern Europe","country":"Italy","state":"","city":"770","borough":"","neighborhood":""},
+{"continent":"Europe","region":"Southern Europe","country":"Spain","state":"","city":"770","borough":"","neighborhood":""},
+{"continent":"Europe","region":"Eastern Europe","country":"Bulgaria","state":"","city":"770","borough":"","neighborhood":""},
+{"continent":"Europe","region":"Central Europe","country":"Austria","state":"","city":"770","borough":"","neighborhood":""},
