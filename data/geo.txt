@@ -1,4 +1,4 @@
-{"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Jerusalem","borough":"","neighborhood":"","lat":"31.7777962","lng":"35.2198935"},
+{"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Jerusalem","borough":"","neighborhood":"","lat":"31.7751695","lng":"35.2274895"},
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Jerusalem","borough":"Beit HaKerem","neighborhood":"","lat":"31.7746222","lng":"35.1879215"},
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Jerusalem","borough":"Nahalat Shiv`a","neighborhood":"","lat":"","lng":""},
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Jerusalem","borough":"Pisgat Zeev","neighborhood":"Pisgat Zeev Tzafon","lat":"","lng":""},
