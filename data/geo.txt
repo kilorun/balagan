@@ -76,7 +76,7 @@
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Southern District","city":"Dead Sea","borough":"","neighborhood":"","lat":"","lng":""},
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Northern District","city":"Tiberias","borough":"","neighborhood":"","lat":"32.7902329","lng":"35.5407589"},
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Northern District","city":"Tiberias","borough":"Shikun ha-Dayagim","neighborhood":"","lat":"","lng":""},
-{"continent":"Asia","region":"Middle East","country":"Israel","state":"Northern District","city":"Haifa","borough":"","neighborhood":"","lat":"32.8050233","lng":"35.0001869"},
+{"continent":"Asia","region":"Middle East","country":"Israel","state":"Haifa District","city":"Haifa","borough":"","neighborhood":"","lat":"32.8050233","lng":"35.0001869"},
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Haifa District","city":"Haifa","borough":"Hadar HaCarmel","neighborhood":"","lat":"32.8117","lng":"34.9986"},
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Haifa District","city":"Haifa","borough":"Carmel Center","neighborhood":"","lat":"32.8047","lng":"34.9856"},
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Haifa District","city":"Haifa","borough":"Neve Sha'anan","neighborhood":"","lat":"32.7878","lng":"35.0161"},
