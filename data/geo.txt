@@ -127,6 +127,7 @@
 {"continent":"Asia","region":"Middle East","country":"Turkey","state":"","city":"Ankara","borough":"","neighborhood":"","lat":"","lng":""},
 {"continent":"Asia","region":"Middle East","country":"Jordan","state":"","city":"Petra","borough":"","neighborhood":"","lat":"","lng":""},
 {"continent":"Asia","region":"Middle East","country":"Egypt","state":"","city":"Sharm El Sheikh","borough":"","neighborhood":"","lat":"","lng":""},
+{"continent":"North America","region":"North America","country":"United States","state":"New York","city":"New York","borough":"","neighborhood":"","lat":"40.7127281","lng":"-74.0060152"},
 {"continent":"North America","region":"North America","country":"United States","state":"New York","city":"New York","borough":"Brooklyn","neighborhood":"","lat":"40.7081","lng":"-73.9571"},
 {"continent":"North America","region":"North America","country":"United States","state":"New York","city":"New York","borough":"Brooklyn","neighborhood":"Williamsburg","lat":"40.7081","lng":"-73.9571"},
 {"continent":"North America","region":"North America","country":"United States","state":"New York","city":"New York","borough":"Brooklyn","neighborhood":"DUMBO","lat":"40.7033","lng":"-73.9881"},
