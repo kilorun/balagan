@@ -19,8 +19,8 @@
     ,"where": "Asia|Israel|Jerusalem_District|Jerusalem"
     ,"url": "https://raw.githubusercontent.com/kilorun/balagan/refs/heads/main/data/Cafes/Asia/Israel/Jerusalem_District/Jerusalem/data.txt"
     ,"data":[]
-    , "icon":"<svg viewBox=`0 0 24 24` fill=`none` stroke=`currentColor` stroke-width=`2` stroke-linecap=`round` stroke-linejoin=`round`><path d=`M3 21h18M5 21V7l7-4 7 4v14M9 10h1M14 10h1M9 14h1M14 14h1`></path></svg>"
-    , "title": [{"k": "en", "v": "Restaurants"},{"k": "he", "v": "מסעדות"}]
+    , "icon":"<svg viewBox=`0 0 24 24` fill=`none` stroke=`currentColor` stroke-width=`2` stroke-linecap=`round` stroke-linejoin=`round`><path d=`M17 8h1a4 4 0 1 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z`></path><line x1=`6` y1=`2` x2=`6` y2=`4`></line><line x1=`10` y1=`2` x2=`10` y2=`4`></line><line x1=`14` y1=`2` x2=`14` y2=`4`></line></svg>"
+    , "title": [{"k": "en", "v": "Cafes"},{"k": "he", "v": "בתי קפה"}]
 },
 {
     "what": "Massages"
