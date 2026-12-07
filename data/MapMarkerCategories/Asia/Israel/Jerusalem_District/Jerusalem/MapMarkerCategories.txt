@@ -23,18 +23,10 @@
     , "title": [{"k": "en", "v": "Cafes"},{"k": "he", "v": "בתי קפה"}]
 },
 {
-    "what": "Massages"
+    "what": "Bars"
     ,"where": "Asia|Israel|Jerusalem_District|Jerusalem"
-    ,"url": "https://raw.githubusercontent.com/kilorun/balagan/refs/heads/main/data/Massages/Asia/Israel/Jerusalem_District/Jerusalem/data.txt"
+    ,"url": "https://raw.githubusercontent.com/kilorun/balagan/refs/heads/main/data/Bars/Asia/Israel/Jerusalem_District/Jerusalem/data.txt"
     ,"data":[]
-    , "icon":"<svg viewBox=`0 0 24 24` fill=`none` stroke=`currentColor` stroke-width=`2` stroke-linecap=`round` stroke-linejoin=`round`><path d=`M3 21h18M5 21V7l7-4 7 4v14M9 10h1M14 10h1M9 14h1M14 14h1`></path></svg>"
-    , "title": [{"k": "en", "v": "Massages"},{"k": "he", "v": "ספא"}]
-},
-{
-    "what": "Toilets"
-    ,"where": "Asia|Israel|Jerusalem_District|Jerusalem"
-    ,"url": "https://raw.githubusercontent.com/kilorun/balagan/refs/heads/main/data/Toilets/Asia/Israel/Jerusalem_District/Jerusalem/data.txt"
-    ,"data":[]
-    , "icon":"<svg viewBox=`0 0 24 24` fill=`none` stroke=`currentColor` stroke-width=`2` stroke-linecap=`round` stroke-linejoin=`round`><path d=`M3 21h18M5 21V7l7-4 7 4v14M9 10h1M14 10h1M9 14h1M14 14h1`></path></svg>"
-    , "title": [{"k": "en", "v": "Toilets"},{"k": "he", "v": "שירותים"}]
+    , "icon":"<svg viewBox=`0 0 24 24` fill=`none` stroke=`currentColor` stroke-width=`2` stroke-linecap=`round` stroke-linejoin=`round`><path d=`M8 22h8M12 11v11M5 3h14l-7 8Z`></path></svg>"
+    , "title": [{"k": "en", "v": "Bars"},{"k": "he", "v": "ברים"}]
 },
