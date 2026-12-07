@@ -1,1 +1,1 @@
-{"u":"https://raw.githubusercontent.com/kilorun/balagan/refs/heads/main/data/"}
+{"url":"https://raw.githubusercontent.com/kilorun/balagan/refs/heads/main/data/"}
