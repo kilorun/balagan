@@ -1,4 +1,4 @@
-{"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Jerusalem","borough":"","neighborhood":"","lat":"31.7751695","lng":"35.2274895"},
+{"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Jerusalem","borough":"","neighborhood":"","lat":"31.7690401","lng":"35.2352142"},
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Jerusalem","borough":"Rehavia","neighborhood":"","lat":"31.7736","lng":"35.2125"},
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Jerusalem","borough":"Nachlaot","neighborhood":"","lat":"31.7825","lng":"35.2108"},
 {"continent":"Asia","region":"Middle East","country":"Israel","state":"Jerusalem District","city":"Jerusalem","borough":"Talbiya","neighborhood":"","lat":"31.7686","lng":"35.2158"},
