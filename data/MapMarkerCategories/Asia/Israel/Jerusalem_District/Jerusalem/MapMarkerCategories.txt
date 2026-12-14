@@ -35,9 +35,9 @@
     , "title": [{"k": "en", "v": "Bars"},{"k": "he", "v": "ברים"}]
 },
 {
-    "what": "Massages"
+    "what": "Spa"
     ,"where": "Asia|Israel|Jerusalem_District|Jerusalem"
-    ,"url": "https://raw.githubusercontent.com/kilorun/balagan/refs/heads/main/data/Massages/Asia/Israel/Jerusalem_District/Jerusalem/data.txt"
+    ,"url": "https://raw.githubusercontent.com/kilorun/balagan/refs/heads/main/data/Spa/Asia/Israel/Jerusalem_District/Jerusalem/data.txt"
     ,"data":[]
     , "icon":"<path d=`M12 4c-2.5 3-3.5 6-3.5 8.5 0 2 1.5 3.5 3.5 3.5s3.5-1.5 3.5-3.5C15.5 10 14.5 7 12 4z` /><path d=`M8.5 12.5C6.5 10.5 4.5 9.5 3 9.5c0 3 1.8 5.5 4.5 6.3` /><path d=`M15.5 12.5c2-2 4-3 5.5-3 0 3-1.8 5.5-4.5 6.3` /><path d=`M6 19.5c2-1 4-1 6 0s4 1 6 0` />"
 , "color":"#0d9488"
