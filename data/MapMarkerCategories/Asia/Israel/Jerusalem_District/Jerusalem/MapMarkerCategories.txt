@@ -4,7 +4,8 @@
     ,"url": "https://raw.githubusercontent.com/kilorun/balagan/refs/heads/main/data/Hotels/Asia/Israel/Jerusalem_District/Jerusalem/data.txt"
     ,"data":[]
     , "icon":"<svg viewBox=`0 0 24 24` fill=`none` stroke=`currentColor` stroke-width=`2` stroke-linecap=`round` stroke-linejoin=`round`><path d=`M3 21h18M5 21V7l7-4 7 4v14M9 10h1M14 10h1M9 14h1M14 14h1`></path></svg>"
-    , "color":"#6366f1"
+    , "svg":"<path d="M3 18v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8M3 14h18M7 10h3v4H7z" />"
+    , "color":"#2563eb"
     , "title": [{"k": "en", "v": "Hotels"},{"k": "he", "v": "מלונות"}]
 },
 {
@@ -13,7 +14,8 @@
     ,"url": "https://raw.githubusercontent.com/kilorun/balagan/refs/heads/main/data/Restaurants/Asia/Israel/Jerusalem_District/Jerusalem/data.txt"
     ,"data":[]
     , "icon":"<svg viewBox=`0 0 24 24` fill=`none` stroke=`currentColor` stroke-width=`2` stroke-linecap=`round` stroke-linejoin=`round`><path d=`M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7`></path></svg>"
-    , "color":"#6366f1"
+    , "svg":"<path d="M7 4v7a2 2 0 0 0 2 2v7M5 4v4a2 2 0 0 0 4 0V4M16 4v16M16 4c2.5 0 3.5 2.5 3.5 5s-1 4-3.5 4" />"
+    , "color":"#ea580c"
     , "title": [{"k": "en", "v": "Restaurants"},{"k": "he", "v": "מסעדות"}]
 },
 {
@@ -22,7 +24,8 @@
     ,"url": "https://raw.githubusercontent.com/kilorun/balagan/refs/heads/main/data/Cafes/Asia/Israel/Jerusalem_District/Jerusalem/data.txt"
     ,"data":[]
     , "icon":"<svg viewBox=`0 0 24 24` fill=`none` stroke=`currentColor` stroke-width=`2` stroke-linecap=`round` stroke-linejoin=`round`><path d=`M17 8h1a4 4 0 1 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z`></path><line x1=`6` y1=`2` x2=`6` y2=`4`></line><line x1=`10` y1=`2` x2=`10` y2=`4`></line><line x1=`14` y1=`2` x2=`14` y2=`4`></line></svg>"
-    , "color":"#6366f1"
+    , "svg":"<path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5V9zm11 1h2a2 2 0 0 1 0 4h-2M7 5c0-1 1-1.5 1-2.5M11 5c0-1 1-1.5 1-2.5" />"
+    , "color":"#854d0e"
     , "title": [{"k": "en", "v": "Cafes"},{"k": "he", "v": "בתי קפה"}]
 },
 {
@@ -31,6 +34,7 @@
     ,"url": "https://raw.githubusercontent.com/kilorun/balagan/refs/heads/main/data/Bars/Asia/Israel/Jerusalem_District/Jerusalem/data.txt"
     ,"data":[]
     , "icon":"<svg viewBox=`0 0 24 24` fill=`none` stroke=`currentColor` stroke-width=`2` stroke-linecap=`round` stroke-linejoin=`round`><path d=`M8 22h8M12 11v11M5 3h14l-7 8Z`></path></svg>"
-    , "color":"#6366f1"
+    , "svg":"<path d="M3 18v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8M3 14h18M7 10h3v4H7z" />"
+    , "color":"#2563eb"
     , "title": [{"k": "en", "v": "Bars"},{"k": "he", "v": "ברים"}]
 },
