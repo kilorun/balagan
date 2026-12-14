@@ -1,7 +1,7 @@
 {
     "id":"Israel_770Museum_Jerusalem_Israel"
     ,"name": [
-      {"k": "en", "v": "Israel Museum, Jerusalem, Israel"}
+      {"k": "en", "v": "Israel Museum 770, Jerusalem, Israel"}
       ,{"k": "he", "v": "מוזיאון ישראל"}
     ]
     ,"phone": [
