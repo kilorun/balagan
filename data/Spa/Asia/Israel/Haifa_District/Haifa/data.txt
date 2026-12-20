@@ -22,3 +22,27 @@
       {"k": "", "v": ""}
     ]
 },
+{
+    "id":"Hativat_Carmeli_Street_47_Haifa_Israel"
+    ,"name": [
+      {"k": "en", "v": "Hativat Carmeli Street 47, Haifa, 3216822, Israel"}
+      ,{"k": "he", "v": "47"}
+    ]
+    ,"phone": [{"k": "w", "v": "770"}]
+    ,"address": [
+      {"k": "en", "v": "Abba Hillel Silver Street 57 Haifa, 3216822, Israel"}
+      ,{"k": "he", "v": "חטיבת כרמלי 47, חיפה, 3216822, ישראל"}
+    ]
+    ,"lat": 32.7951453
+    ,"lng": 35.0192999
+    ,"rating": 0.0
+    ,"distance": [
+      {"k": "en", "v": ""}
+      ,{"k": "he", "v": ""}
+    ]
+    ,"stars": "5"
+    ,"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGx-lT8HKvrssjgDSF9atXtzZNl1L4xV5Ep6ZVOTDCHA&s=10"
+    ,"web":[
+      {"k": "", "v": ""}
+    ]
+},
