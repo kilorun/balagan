@@ -1,1 +1,9 @@
-aaa
+{
+    "what": "TrainStations"
+    ,"where": "Asia|Israel|Haifa_District|Haifa"
+    ,"url": "https://raw.githubusercontent.com/kilorun/balagan/refs/heads/main/data/TrainStations/Asia/Israel/Haifa_District/Haifa/data.txt"
+    ,"data":[]
+    , "icon":"<rect x=`6` y=`4` width=`12` height=`13` rx=`3` /><path d=`M6 11h12M9 14h.01M15 14h.01M8 17l-2 3M16 17l2 3` />"
+    , "color":"#0891b2"
+    , "title": [{"k": "en", "v": "Hotels"},{"k": "he", "v": "מלונות"}]
+},
