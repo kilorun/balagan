@@ -46,3 +46,28 @@
       {"k": "", "v": ""}
     ]
 },
+{
+    "id":"Shalom_Shabazy_Street_11_Haifa_Israel"
+    ,"name": [
+      {"k": "en", "v": "Shalom Shabazy Street 11, Haifa, 3269841, Israel"}
+      ,{"k": "he", "v": "47"}
+    ]
+    ,"phone": [{"k": "w", "v": "770"}]
+    ,"address": [
+      {"k": "en", "v": "Shalom Shabazy Street 11 Haifa, 3269841, Israel"}
+      ,{"k": "he", "v": "שלום שבזי 11, חיפה, 3269841, ישראל"}
+    ]
+    ,"lat": 32.7968618
+    ,"lng": 35.0179338
+    ,"rating": 0.0
+    ,"distance": [
+      {"k": "en", "v": ""}
+      ,{"k": "he", "v": ""}
+    ]
+    ,"stars": "5"
+    ,"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGx-lT8HKvrssjgDSF9atXtzZNl1L4xV5Ep6ZVOTDCHA&s=10"
+    ,"web":[
+      {"k": "", "v": ""}
+    ]
+},
+
