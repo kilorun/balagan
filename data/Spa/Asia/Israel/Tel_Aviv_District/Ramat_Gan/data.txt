@@ -1,1 +1,24 @@
-שששש
+{
+    "id":"Pinhas_Rotenberg_Street_47_Ramat_Gan_Israel"
+    ,"name": [
+      {"k": "en", "v": "Pinhas Rotenberg Street 47, Ramat_Gan, 5234146, Israel"}
+      ,{"k": "he", "v": "פנחס רוטנברג 47"}
+    ]
+    ,"phone": [{"k": "w", "v": "770"}]
+    ,"address": [
+      {"k": "en", "v": "Pinhas Rutenberg Street 47 Ramat_Gan, 5234146, Israel"}
+      ,{"k": "he", "v": "פנחס רוטנברג 47, חיפה, 3269702, ישראל"}
+    ]
+    ,"lat": 32.06401241050277
+    ,"lng": 34.82603652531615
+    ,"rating": 0.0
+    ,"distance": [
+      {"k": "en", "v": ""}
+      ,{"k": "he", "v": ""}
+    ]
+    ,"stars": "5"
+    ,"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGx-lT8HKvrssjgDSF9atXtzZNl1L4xV5Ep6ZVOTDCHA&s=10"
+    ,"web":[
+      {"k": "", "v": ""}
+    ]
+},
