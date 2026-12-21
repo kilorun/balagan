@@ -22,3 +22,70 @@
       {"k": "", "v": ""}
     ]
 },
+{
+    "id":"Herzl_Street_60_Ramat_Gan_Israel"
+    ,"name": [
+      {"k": "en", "v": "Herzl Street 60, Ramat_Gan, 5242510, Israel"}
+    ]
+    ,"phone": [{"k": "w", "v": "770"}]
+    ,"address": [
+      {"k": "en", "v": "Herzl Street 60 Ramat_Gan, 5242510, Israel"}
+    ]
+    ,"lat": 32.0853198
+    ,"lng": 34.8151749
+    ,"rating": 0.0
+    ,"distance": [
+      {"k": "en", "v": ""}
+      ,{"k": "he", "v": ""}
+    ]
+    ,"stars": "5"
+    ,"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGx-lT8HKvrssjgDSF9atXtzZNl1L4xV5Ep6ZVOTDCHA&s=10"
+    ,"web":[
+      {"k": "", "v": ""}
+    ]
+},
+{
+    "id":"Elimelech_Street_1_Ramat_Gan_Israel"
+    ,"name": [
+      {"k": "en", "v": "Elimelech Street 1, Ramat_Gan, 5242510, Israel"}
+    ]
+    ,"phone": [{"k": "w", "v": "770"}]
+    ,"address": [
+      {"k": "en", "v": "Elimelech Street 1 Ramat_Gan, 5242510, Israel"}
+    ]
+    ,"lat": 32.0863470
+    ,"lng": 34.8151696
+    ,"rating": 0.0
+    ,"distance": [
+      {"k": "en", "v": ""}
+      ,{"k": "he", "v": ""}
+    ]
+    ,"stars": "5"
+    ,"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGx-lT8HKvrssjgDSF9atXtzZNl1L4xV5Ep6ZVOTDCHA&s=10"
+    ,"web":[
+      {"k": "", "v": ""}
+    ]
+},
+{
+    "id":"Elimelech_Street_10_Ramat_Gan_Israel"
+    ,"name": [
+      {"k": "en", "v": "Elimelech Street 10, Ramat_Gan, 5242510, Israel"}
+    ]
+    ,"phone": [{"k": "w", "v": "770"}]
+    ,"address": [
+      {"k": "en", "v": "Elimelech Street 10 Ramat_Gan, 5242510, Israel"}
+    ]
+    ,"lat": 32.0865561
+    ,"lng": 34.8165321
+    ,"rating": 0.0
+    ,"distance": [
+      {"k": "en", "v": ""}
+      ,{"k": "he", "v": ""}
+    ]
+    ,"stars": "5"
+    ,"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGx-lT8HKvrssjgDSF9atXtzZNl1L4xV5Ep6ZVOTDCHA&s=10"
+    ,"web":[
+      {"k": "", "v": ""}
+    ]
+},
+
