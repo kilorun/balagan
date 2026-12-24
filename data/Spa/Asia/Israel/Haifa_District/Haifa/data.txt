@@ -17,6 +17,13 @@
         ,{"l": "en", "k": "Daily Hours", "v": "08:00 – 19:00"}
         ,{"l": "en", "k": "Water Temp", "v": "38°C – 42°C"}
         ]
+    ,"amenities": [
+        {"l": "en", "k": "", "v": "Mineral Pools"}
+        ,{"l": "en", "k": "", "v": "Sauna & Steam"}
+        ,{"l": "en", "k": "", "v": "Massage & Spa"}
+        ,{"l": "en", "k": "", "v": "Sea of Galilee View"}
+        ,{"l": "en", "k": "", "v": "Free Parking"}
+        ]
     ,"lat": 32.7897737
     ,"lng": 35.0113136
     ,"rating": 0.0
