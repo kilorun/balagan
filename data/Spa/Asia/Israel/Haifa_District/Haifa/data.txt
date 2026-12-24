@@ -51,6 +51,18 @@
       {"k": "en", "v": "Abba Hillel Silver Street 57 Haifa, 3216822, Israel"}
       ,{"k": "he", "v": "חטיבת כרמלי 47, חיפה, 3216822, ישראל"}
     ]
+    ,"meta": [
+        {"l": "en", "k": "Reception", "v": "04-672-8500"}
+        ,{"l": "en", "k": "Daily Hours", "v": "08:00 – 19:00"}
+        ,{"l": "en", "k": "Water Temp", "v": "38°C – 42°C"}
+        ]
+    ,"amenities": [
+        {"l": "en", "k": "", "v": "Mineral Pools"}
+        ,{"l": "en", "k": "", "v": "Sauna & Steam"}
+        ,{"l": "en", "k": "", "v": "Massage & Spa"}
+        ,{"l": "en", "k": "", "v": "Sea of Galilee View"}
+        ,{"l": "en", "k": "", "v": "Free Parking"}
+        ]
     ,"lat": 32.7951453
     ,"lng": 35.0192999
     ,"rating": 0.0
@@ -78,6 +90,18 @@
       {"k": "en", "v": "Shalom Shabazy Street 11 Haifa, 3269841, Israel"}
       ,{"k": "he", "v": "שלום שבזי 11, חיפה, 3269841, ישראל"}
     ]
+    ,"meta": [
+        {"l": "en", "k": "Reception", "v": "04-672-8500"}
+        ,{"l": "en", "k": "Daily Hours", "v": "08:00 – 19:00"}
+        ,{"l": "en", "k": "Water Temp", "v": "38°C – 42°C"}
+        ]
+    ,"amenities": [
+        {"l": "en", "k": "", "v": "Mineral Pools"}
+        ,{"l": "en", "k": "", "v": "Sauna & Steam"}
+        ,{"l": "en", "k": "", "v": "Massage & Spa"}
+        ,{"l": "en", "k": "", "v": "Sea of Galilee View"}
+        ,{"l": "en", "k": "", "v": "Free Parking"}
+        ]
     ,"lat": 32.7968618
     ,"lng": 35.0179338
     ,"rating": 0.0
