@@ -43,7 +43,10 @@
       {"k": "en", "v": "Hativat Carmeli Street 47, Haifa, 3216822, Israel"}
       ,{"k": "he", "v": "47"}
     ]
-    ,"phone": [{"k": "w", "v": "770"}]
+    ,"phone": [
+        {"k": "p", "v": "+972521234567"}
+        ,{"k": "w", "v": "972521234567"}
+        ]
     ,"address": [
       {"k": "en", "v": "Abba Hillel Silver Street 57 Haifa, 3216822, Israel"}
       ,{"k": "he", "v": "חטיבת כרמלי 47, חיפה, 3216822, ישראל"}
@@ -67,7 +70,10 @@
       {"k": "en", "v": "Shalom Shabazy Street 11, Haifa, 3269841, Israel"}
       ,{"k": "he", "v": "47"}
     ]
-    ,"phone": [{"k": "w", "v": "770"}]
+    ,"phone": [
+        {"k": "p", "v": "+972521234567"}
+        ,{"k": "w", "v": "972521234567"}
+        ]
     ,"address": [
       {"k": "en", "v": "Shalom Shabazy Street 11 Haifa, 3269841, Israel"}
       ,{"k": "he", "v": "שלום שבזי 11, חיפה, 3269841, ישראל"}
