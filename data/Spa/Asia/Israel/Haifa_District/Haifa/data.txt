@@ -1,7 +1,7 @@
 {
     "id":"Abba_Hillel_Silver_Street_57_Haifa_Israel"
     ,"name": [
-      {"k": "en", "v": "Abba Hillel Silver Street 57, Haifa, 3269702, Israel"}
+      {"k": "en", "v": "Abba Hillel Silver Street 57"}
       ,{"k": "he", "v": "אבא הלל סילבר 57"}
     ]
     ,"phone": [{"k": "w", "v": "770"}]
