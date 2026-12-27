@@ -51,9 +51,7 @@
       {"l": "en", "v": "Hativat Carmeli Street 47, Haifa, 3216822, Israel"}
       ,{"l": "he", "v": "47"}
     ]
-    ,"subname": [
-      {"l": "en", "v": "Abba Hillel Silver 770"}
-    ]
+    ,"subname": []
     ,"phone": [
         {"k": "p", "v": "+972521234567"}
         ,{"k": "w", "v": "972521234567"}
@@ -63,9 +61,7 @@
       , {"l": "en", "k": "map", "v": "Abba Hillel Silver Street 57 Haifa, 3269702, Israel"}
       ,{"l": "he", "k": "show", "v": "אבא הלל סילבר 57, חיפה"}
     ]
-    ,"desc": [
-      {"l": "en", "k": "", "v": ""}
-    ]
+    ,"desc": []
     ,"meta": []
     ,"amenities": []
     ,"lat": 32.7951453
