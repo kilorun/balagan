@@ -22,3 +22,26 @@
     ,"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6PB1_gr2ITJHZZLePB7v2f1j-Ys2P9nrNL9WXJhwUKA&s=10"
     ,"web":[]
 },
+{
+    "id":"Bat_Gallim_Train_Station_Haifa_Israel"
+    ,"name": [
+      {"l": "en", "v": "Bat Gallim Train Station"}
+      ,{"l": "he", "v": "תחנת רכבת בת גלים"}
+    ]
+    ,"phone": []
+    ,"address": [
+      {"l": "en", "k": "show", "v": "Bat Gallim Train Station, Haifa"}
+      ,{"l": "en", "k": "map", "v": "Bat Gallim Train Station, Haifa, 3525422, Israel"}
+      ,{"l": "he", "k": "show", "v": "תחנת רכבת חיפה בת גלים, חיפה, 3341231, ישראל"}
+    ]
+    ,"desc": []
+    ,"meta": []
+    ,"amenities": []
+    ,"lat": 32.8304679
+    ,"lng": 34.9818742
+    ,"rating": 0.0
+    ,"distance": []
+    ,"stars": "5"
+    ,"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6PB1_gr2ITJHZZLePB7v2f1j-Ys2P9nrNL9WXJhwUKA&s=10"
+    ,"web":[]
+},
