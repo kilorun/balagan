@@ -63,6 +63,9 @@
       , {"l": "en", "k": "map", "v": "Abba Hillel Silver Street 57 Haifa, 3269702, Israel"}
       ,{"l": "he", "k": "show", "v": "אבא הלל סילבר 57, חיפה"}
     ]
+    ,"desc": [
+      {"l": "en", "k": "", "v": ""}
+    ]
     ,"meta": [
         {"l": "en", "k": "Reception", "v": "04-672-8500"}
         ,{"l": "en", "k": "Daily Hours", "v": "08:00 – 19:00"}
@@ -105,6 +108,9 @@
       {"l": "en", "k": "show", "v": "Abba Hillel Silver Street 57 Haifa"}
       , {"l": "en", "k": "map", "v": "Abba Hillel Silver Street 57 Haifa, 3269702, Israel"}
       ,{"l": "he", "k": "show", "v": "אבא הלל סילבר 57, חיפה"}
+    ]
+    ,"desc": [
+      {"l": "en", "k": "", "v": ""}
     ]
     ,"meta": [
         {"l": "en", "k": "Reception", "v": "04-672-8500"}
