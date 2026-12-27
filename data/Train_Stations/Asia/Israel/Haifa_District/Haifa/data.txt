@@ -28,6 +28,7 @@
       {"l": "en", "v": "Bat Gallim Train Station"}
       ,{"l": "he", "v": "תחנת רכבת בת גלים"}
     ]
+    ,"subname": []
     ,"phone": []
     ,"address": [
       {"l": "en", "k": "show", "v": "Bat Gallim Train Station, Haifa"}
