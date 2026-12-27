@@ -8,7 +8,7 @@
     ,"phone": []
     ,"address": [
       {"l": "en", "k": "show", "v": "Hof HaCarmel Train Station, Haifa"}
-      , {"l": "en", "k": "map", "v": "Hof HaCarmel Train Station, Haifa, 3508508, Israel"}
+      ,{"l": "en", "k": "map", "v": "Hof HaCarmel Train Station, Haifa, 3508508, Israel"}
       ,{"l": "he", "k": "show", "v": "תחנת רכבת חיפה חוף הכרמל, חיפה, 3508508, ישראל"}
     ]
     ,"desc": []
@@ -31,7 +31,7 @@
     ,"phone": []
     ,"address": [
       {"l": "en", "k": "show", "v": "Bat Gallim Train Station, Haifa"}
-      , {"l": "en", "k": "map", "v": "Bat Gallim Train Station, Haifa, 3525422, Israel"}
+      ,{"l": "en", "k": "map", "v": "Bat Gallim Train Station, Haifa, 3525422, Israel"}
       ,{"l": "he", "k": "show", "v": "תחנת רכבת חיפה בת גלים, חיפה, 3341231, ישראל"}
     ]
     ,"desc": []
@@ -54,33 +54,28 @@
     ,"phone": [{"k": "w", "v": "770"}]
     ,"address": [
       {"l": "en", "k": "show", "v": "HaShmona Train Station, Haifa"}
-      , {"l": "en", "k": "map", "v": "HaShmona Train Station, Haifa, 3341231, Israel"}
+      ,{"l": "en", "k": "map", "v": "HaShmona Train Station, Haifa, 3341231, Israel"}
       ,{"k": "he", "k": "show", "v": "תחנת רכבת חיפה מרכז השמונה, חיפה"}
     ]
     ,"lat": 32.8223268
     ,"lng": 34.9971199
     ,"rating": 0.0
-    ,"distance": [
-      {"k": "en", "v": ""}
-      ,{"k": "he", "v": ""}
-    ]
+    ,"distance": []
     ,"stars": "5"
     ,"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6PB1_gr2ITJHZZLePB7v2f1j-Ys2P9nrNL9WXJhwUKA&s=10"
-    ,"web":[
-      {"k": "", "v": ""}
-    ]
+    ,"web":[]
 },
 {
     "id":"HaMifrats_Central_Train_Station_Haifa_Israel"
     ,"name": [
-      {"k": "en", "v": "HaMifrats Central Train Station"}
-      ,{"k": "he", "v": "תחנת רכבת מרכזית המפרץ"}
+      {"l": "en", "v": "HaMifrats Central Train Station"}
+      ,{"l": "he", "v": "תחנת רכבת מרכזית המפרץ"}
     ]
     ,"phone": [{"k": "w", "v": "770"}]
     ,"address": [
-      {"k": "en", "k": "show", "v": "HaMifrats Central Train Station, Haifa"}
-      , {"k": "en", "k": "map", "v": "HaMifrats Central Train Station, Haifa, 3341231, Israel"}
-      ,{"k": "he", "k": "show", "v": "תחנת רכבת חיפה מרכזית המפרץ, חיפה, 3688518, ישראל"}
+      {"l": "en", "k": "show", "v": "HaMifrats Central Train Station, Haifa"}
+      ,{"l": "en", "k": "map", "v": "HaMifrats Central Train Station, Haifa, 3341231, Israel"}
+      ,{"l": "he", "k": "show", "v": "תחנת רכבת חיפה מרכזית המפרץ, חיפה, 3688518, ישראל"}
     ]
     ,"desc": []
     ,"meta": []
@@ -102,7 +97,7 @@
     ,"phone": []
     ,"address": [
       {"l": "en", "k": "show", "v": "HaMifrats Central Train Station, Haifa"}
-      , {"l": "en", "k": "map", "v": "HaMifrats Central Train Station, Haifa, Israel"}
+      ,{"l": "en", "k": "map", "v": "HaMifrats Central Train Station, Haifa, Israel"}
       ,{"l": "he", "k": "show", "v": "תחנת רכבת חיפה חוצות המפרץ, חיפה, ישראל"}
     ]
     ,"desc": []
@@ -125,7 +120,7 @@
     ,"phone": []
     ,"address": [
       {"l": "en", "k": "show", "v": "Kiryat Haim Central Train Station, Haifa"}
-      {"l": "en", "k": "map", "v": "Kiryat Haim Central Train Station, Haifa, 2630050, Israel"}
+      ,{"l": "en", "k": "map", "v": "Kiryat Haim Central Train Station, Haifa, 2630050, Israel"}
       ,{"l": "he", "k": "show", "v": "תחנת רכבת חיפה קרית חיים, חיפה, 2630050, ישראל"}
     ]
     ,"desc": []
