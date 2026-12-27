@@ -16,6 +16,10 @@
       , {"l": "en", "k": "map", "v": "Abba Hillel Silver Street 57 Haifa, 3269702, Israel"}
       ,{"l": "he", "k": "show", "v": "אבא הלל סילבר 57, חיפה"}
     ]
+    ,"description": [
+      {"l": "en", "k": "", "v": "Historic lakeside thermo-mineral springs along the Sea of Galilee featuring 17 mineral-rich pools, dry & wet saunas, holistic spa treatments, and freshwater pools."}
+      ,{"l": "he", "k": "", "v": "אבא הלל סילבר 57, חיפה"}
+    ]
     ,"meta": [
         {"l": "en", "k": "Reception", "v": "04-672-8500"}
         ,{"l": "en", "k": "Daily Hours", "v": "08:00 – 19:00"}
