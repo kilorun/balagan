@@ -48,7 +48,7 @@
 {
     "id":"Hativat_Carmeli_Street_47_Haifa_Israel"
     ,"name": [
-      {"l": "en", "v": "Hativat Carmeli Street 47, Haifa, 3216822, Israel"}
+      {"l": "en", "v": "Hativat Carmeli Street 47, Haifa"}
       ,{"l": "he", "v": "47"}
     ]
     ,"subname": []
@@ -80,7 +80,7 @@
 {
     "id":"Shalom_Shabazy_Street_11_Haifa_Israel"
     ,"name": [
-      {"l": "en", "v": "Shalom Shabazy Street 11, Haifa, 3269841, Israel"}
+      {"l": "en", "v": "Shalom Shabazy Street 11"}
       ,{"l": "he", "v": "47"}
     ]
     ,"subname": []
