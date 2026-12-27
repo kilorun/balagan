@@ -53,12 +53,15 @@
       ,{"l": "he", "v": "תחנת רכבת מרכז השמונה"}
     ]
     ,"subname": []
-    ,"phone": [{"k": "w", "v": "770"}]
+    ,"phone": []
     ,"address": [
       {"l": "en", "k": "show", "v": "HaShmona Train Station, Haifa"}
       ,{"l": "en", "k": "map", "v": "HaShmona Train Station, Haifa, 3341231, Israel"}
       ,{"k": "he", "k": "show", "v": "תחנת רכבת חיפה מרכז השמונה, חיפה"}
     ]
+    ,"desc": []
+    ,"meta": []
+    ,"amenities": []
     ,"lat": 32.8223268
     ,"lng": 34.9971199
     ,"rating": 0.0
