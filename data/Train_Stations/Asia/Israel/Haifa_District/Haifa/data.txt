@@ -129,7 +129,7 @@
     ,"address": [
       {"l": "en", "k": "show", "v": "Sderot Ahi Eilat, Kiryat Haim, Haifa"}
       ,{"l": "en", "k": "map", "v": "Kiryat Haim Central Train Station, Haifa, 2630050, Israel"}
-      ,{"l": "he", "k": "show", "v": "שדרות אח"י אילת, קרית חיים, חיפה"}
+      ,{"l": "he", "k": "show", "v": "שדרות אח``י אילת, קרית חיים, חיפה"}
     ]
     ,"desc": []
     ,"meta": []
