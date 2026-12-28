@@ -7,15 +7,15 @@
     ,"subname": []
     ,"phone": []
     ,"address": [
-      {"l": "en", "k": "show", "v": "Hof HaCarmel Train Station, Haifa"}
+      {"l": "en", "k": "show", "v": "Andrei Sakharov, Haifa"}
       ,{"l": "en", "k": "map", "v": "Hof HaCarmel Train Station, Haifa, 3508508, Israel"}
-      ,{"l": "he", "k": "show", "v": "תחנת רכבת חיפה חוף הכרמל, חיפה, 3508508, ישראל"}
+      ,{"l": "he", "k": "show", "v": "אנדרי סחרוב, חיפה, ישראל"}
     ]
     ,"desc": []
     ,"meta": []
     ,"amenities": []
-    ,"lat": 32.7935407
-    ,"lng": 34.9573267
+    ,"lat": 32.793514
+    ,"lng": 34.957457
     ,"rating": 0.0
     ,"distance": []
     ,"stars": "5"
@@ -31,15 +31,15 @@
     ,"subname": []
     ,"phone": []
     ,"address": [
-      {"l": "en", "k": "show", "v": "Bat Gallim Train Station, Haifa"}
+      {"l": "en", "k": "show", "v": "Lotz Sharl, Bat Gallim, Haifa"}
       ,{"l": "en", "k": "map", "v": "Bat Gallim Train Station, Haifa, 3525422, Israel"}
-      ,{"l": "he", "k": "show", "v": "תחנת רכבת חיפה בת גלים, חיפה, 3341231, ישראל"}
+      ,{"l": "he", "k": "show", "v": "שרל לוץ, בת גלים, חיפה"}
     ]
     ,"desc": []
     ,"meta": []
     ,"amenities": []
-    ,"lat": 32.8304679
-    ,"lng": 34.9818742
+    ,"lat": 32.830340
+    ,"lng": 34.981759
     ,"rating": 0.0
     ,"distance": []
     ,"stars": "5"
@@ -55,15 +55,15 @@
     ,"subname": []
     ,"phone": []
     ,"address": [
-      {"l": "en", "k": "show", "v": "HaShmona Train Station, Haifa"}
+      {"l": "en", "k": "show", "v": "HaAtzmaut, Ir Tachtit (Lower City), Haifa"}
       ,{"l": "en", "k": "map", "v": "HaShmona Train Station, Haifa, 3341231, Israel"}
-      ,{"k": "he", "k": "show", "v": "תחנת רכבת חיפה מרכז השמונה, חיפה"}
+      ,{"k": "he", "k": "show", "v": "העצמאות, עיר תחתית, חיפה"}
     ]
     ,"desc": []
     ,"meta": []
     ,"amenities": []
-    ,"lat": 32.8223268
-    ,"lng": 34.9971199
+    ,"lat": 32.822302
+    ,"lng": 34.997363
     ,"rating": 0.0
     ,"distance": []
     ,"stars": "5"
@@ -79,15 +79,15 @@
     ,"subname": []
     ,"phone": [{"k": "w", "v": "770"}]
     ,"address": [
-      {"l": "en", "k": "show", "v": "HaMifrats Central Train Station, Haifa"}
+      {"l": "en", "k": "show", "v": "Metronit, Haifa"}
       ,{"l": "en", "k": "map", "v": "HaMifrats Central Train Station, Haifa, 3341231, Israel"}
-      ,{"l": "he", "k": "show", "v": "תחנת רכבת חיפה מרכזית המפרץ, חיפה, 3688518, ישראל"}
+      ,{"l": "he", "k": "show", "v": "מטרונית, חיפה"}
     ]
     ,"desc": []
     ,"meta": []
     ,"amenities": []
-    ,"lat": 32.7938923
-    ,"lng": 35.0370881
+    ,"lat": 32.793892
+    ,"lng": 35.037088
     ,"rating": 0.0
     ,"distance": []
     ,"stars": "5"
@@ -103,15 +103,15 @@
     ,"subname": []
     ,"phone": []
     ,"address": [
-      {"l": "en", "k": "show", "v": "HaMifrats Central Train Station, Haifa"}
+      {"l": "en", "k": "show", "v": "Hakitor, Haifa"}
       ,{"l": "en", "k": "map", "v": "HaMifrats Central Train Station, Haifa, Israel"}
-      ,{"l": "he", "k": "show", "v": "תחנת רכבת חיפה חוצות המפרץ, חיפה, ישראל"}
+      ,{"l": "he", "k": "show", "v": "הקיטור, חיפה, ישראל"}
     ]
     ,"desc": []
     ,"meta": []
     ,"amenities": []
-    ,"lat": 32.81034555998788
-    ,"lng": 35.054521343270395
+    ,"lat": 32.809401
+    ,"lng": 35.054417
     ,"rating": 0.0
     ,"distance": []
     ,"stars": "5"
@@ -127,15 +127,15 @@
     ,"subname": []
     ,"phone": []
     ,"address": [
-      {"l": "en", "k": "show", "v": "Kiryat Haim Central Train Station, Haifa"}
+      {"l": "en", "k": "show", "v": "Sderot Ahi Eilat, Kiryat Haim, Haifa"}
       ,{"l": "en", "k": "map", "v": "Kiryat Haim Central Train Station, Haifa, 2630050, Israel"}
-      ,{"l": "he", "k": "show", "v": "תחנת רכבת חיפה קרית חיים, חיפה, 2630050, ישראל"}
+      ,{"l": "he", "k": "show", "v": "שדרות אח"י אילת, קרית חיים, חיפה"}
     ]
     ,"desc": []
     ,"meta": []
     ,"amenities": []
-    ,"lat": 32.8248242
-    ,"lng": 35.0644219
+    ,"lat": 32.824813
+    ,"lng": 35.064274
     ,"rating": 0.0
     ,"distance": []
     ,"stars": "5"
@@ -151,15 +151,15 @@
     ,"subname": []
     ,"phone": [{"k": "w", "v": "770"}]
     ,"address": [
-      {"l": "en", "k": "show", "v": "Kiryat Motzkin Central Train Station, Haifa"}
+      {"l": "en", "k": "show", "v": "Sheshet HaYamim, Kiryat Haim, Haifa"}
       , {"l": "en", "k": "show", "v": "Kiryat Motzkin Central Train Station, Haifa, 2630050, Israel"}
-      ,{"l": "he", "k": "show", "v": "תחנת רכבת חיפה קרית מוצקין, חיפה, 2630050, ישראל"}
+      ,{"l": "he", "k": "show", "v": "ששת הימים, קרית חיים, חיפה"}
     ]
     ,"desc": []
     ,"meta": []
     ,"amenities": []
-    ,"lat": 32.8332806
-    ,"lng": 35.0703281
+    ,"lat": 32.832957
+    ,"lng": 35.069924
     ,"rating": 0.0
     ,"distance": []
     ,"stars": "5"
